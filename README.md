@@ -2,6 +2,8 @@
 
 [Eliott G author page on Amazon](https://amazon.com/author/eliottg)
 
+[Ganymede Station UFO archive on Patreon](https://www.patreon.com/GanymedeStation)
+
 Catalog: [https://eliott-g-ufo-books.netlify.app](https://eliott-g-ufo-books.netlify.app)
 
 - [Caught on NASA Cameras: The UFOs Hiding in NASA's Own Photographs](https://eliott-g-ufo-books.netlify.app/caught-on-nasa-cameras.html)
